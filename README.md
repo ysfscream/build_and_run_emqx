@@ -45,6 +45,20 @@ sudo yum install -y git gcc gcc-c++ make erlang openssl openssl-devel
 
 ## Usage
 
+### Copy to Docker Container
+
+To copy the script into a Docker container (e.g., `emqx-build-env`):
+
+```bash
+docker cp build_and_run.sh emqx-build-env:/build_and_run.sh
+```
+
+Then execute inside the container:
+
+```bash
+docker exec emqx-build-env /build_and_run.sh
+```
+
 ### Basic Usage
 
 Build and run EMQX using the default branch (`release-61`):
